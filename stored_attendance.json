@@ -3,9 +3,9 @@
     {
       "sno": "1",
       "subject": "Internship & Project Work",
-      "held": 18,
+      "held": 24,
       "present": 9,
-      "percentage": "50.0%"
+      "percentage": "37.5%"
     },
     {
       "sno": "2",
@@ -15,6 +15,6 @@
       "percentage": "100.0%"
     }
   ],
-  "overall_percentage": "62.5 %",
-  "timestamp": "04/12/2026 02:08"
+  "overall_percentage": "50 %",
+  "timestamp": "04/12/2026 19:19"
 }
