@@ -10,11 +10,11 @@
     {
       "sno": "2",
       "subject": "Technical Training",
-      "held": 12,
-      "present": 12,
+      "held": 15,
+      "present": 15,
       "percentage": "100.0%"
     }
   ],
-  "overall_percentage": "75 %",
-  "timestamp": "14/12/2026 02:04"
+  "overall_percentage": "76.19 %",
+  "timestamp": "14/12/2026 15:54"
 }
